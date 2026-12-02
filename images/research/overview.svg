@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="302" viewBox="0 0 960 302" role="img" aria-labelledby="title desc">
+<title id="title">Efficient and self-improving agents</title>
+<desc id="desc">Research overview adapted from Qinbin Li's presentation, organized as systems, algorithms and applications, connected through execution experience and feedback.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7" fill="none" stroke="#8496a7"/></marker></defs>
+<g font-family="Arial, Microsoft YaHei, sans-serif">
+<g fill="#fafbfd" stroke="#d7dfe6"><rect x="1" y="1" width="830" height="82" rx="3"/><rect x="1" y="110" width="830" height="82" rx="3"/><rect x="1" y="219" width="830" height="82" rx="3"/></g>
+<g fill="#edf2f7"><path d="M4 2 H166 V82 H4 Z"/><path d="M4 111 H166 V191 H4 Z"/><path d="M4 220 H166 V300 H4 Z"/></g>
+<g fill="#2b4c69" font-size="20" font-weight="600"><text x="22" y="48">Systems</text><text x="22" y="157">Algorithms</text><text x="22" y="266">Applications</text></g>
+<g fill="#27333e" font-size="20"><text x="190" y="33">Systems for Agents &amp; Agents for Systems</text><text x="190" y="142">Self-Improving Agents</text><text x="190" y="251">Agents for Science &amp; Education</text></g>
+<g fill="#5c6977" font-size="16"><text x="190" y="61">Runtime &amp; serving · Workflow orchestration · Memory &amp; storage</text><text x="190" y="170">Tool-use experience · Learning from interaction · Feedback</text><text x="190" y="279">AI for science · Medical education · Expert alignment</text></g>
+<g fill="none" stroke="#8496a7" stroke-width="1.4" marker-end="url(#arrow)"><path d="M415 84 V107"/><path d="M415 193 V216"/><path d="M833 260 H856 V41 H834" stroke-dasharray="4 4"/></g>
+<g fill="#5c6977" font-size="14"><text x="872" y="134">Experience</text><text x="872" y="156">&amp; feedback</text></g>
+</g></svg>

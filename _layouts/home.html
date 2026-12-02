@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} | Qinbin Li</title>
+<meta name="description" content="{{ page.description | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:title" content="{{ page.title | escape }} | Qinbin Li">
+<meta property="og:description" content="{{ page.description | escape }}">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{{ '/images/profile.jpg' | absolute_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header wrap">
+<a class="wordmark" href="{{ '/' | relative_url }}">Qinbin Li</a>
+<nav aria-label="Main navigation">
+<a href="{{ '/' | relative_url }}">Home</a>
+<a href="{{ '/#research' | relative_url }}">Research</a>
+<a href="{{ '/publications/' | relative_url }}">Selected Publications</a>
+<a href="{{ '/#honors' | relative_url }}">Honors</a>
+</nav>
+</header>
+<main id="main" class="wrap">{{ content }}</main>
+<footer class="site-footer wrap">Qinbin Li · Huazhong University of Science and Technology</footer>
+</body>
+</html>

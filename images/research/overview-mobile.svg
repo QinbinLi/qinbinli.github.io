@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="448" viewBox="0 0 420 448">
+<title>Systems, algorithms and applications for self-improving agents</title>
+<g font-family="Arial, sans-serif">
+<g fill="#fafbfd" stroke="#d7dfe6"><rect x="1" y="1" width="418" height="120" rx="3"/><rect x="1" y="142" width="418" height="120" rx="3"/><rect x="1" y="283" width="418" height="120" rx="3"/></g>
+<g fill="#2b4c69" font-size="17" font-weight="600"><text x="18" y="29">Systems</text><text x="18" y="170">Algorithms</text><text x="18" y="311">Applications</text></g>
+<g fill="#27333e" font-size="19"><text x="18" y="59">Systems for Agents &amp; Agents for Systems</text><text x="18" y="200">Self-Improving Agents</text><text x="18" y="341">Agents for Science &amp; Education</text></g>
+<g fill="#5c6977" font-size="16"><text x="18" y="85">Runtime &amp; serving · Workflow orchestration</text><text x="18" y="107">Memory &amp; storage</text><text x="18" y="226">Tool-use experience · Learning from interaction</text><text x="18" y="248">Feedback</text><text x="18" y="367">AI for science · Medical education</text><text x="18" y="389">Expert alignment</text></g>
+<g stroke="#8496a7" fill="none"><path d="M210 122 V140 M205 135 L210 140 L215 135"/><path d="M210 263 V281 M205 276 L210 281 L215 276"/></g>
+<text x="210" y="434" text-anchor="middle" fill="#5c6977" font-size="16">Experience &amp; feedback improve all three.</text>
+</g></svg>
